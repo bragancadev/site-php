@@ -1,0 +1,93 @@
+/* Classe personalizada para título gigante */
+.titulo-grande 
+{
+    font-size: 2rem; /* tamanho padrão para mobile */
+}
+
+/* Para telas médias */
+@media (min-width: 768px) 
+{
+    .titulo-grande {
+        font-size: 3.5rem;
+    }
+}
+
+/* Para telas grandes */
+@media (min-width: 1200px) 
+{
+    .titulo-grande {
+        font-size: 3.5rem;
+    }
+}
+/* Butão da navbar para telas pequenas (mobile) */
+@media (max-width: 991.98px) {
+    #navbarNav 
+    {
+        width: auto; /* tamanho do menu limitado */
+        min-width: 120px; /* opcional */
+        position: absolute;
+        right: 0;
+        top: 100%; /* garante que apareça abaixo do botão */
+        background-color: #004080;
+        z-index: 1050;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+
+    #navbarNav .nav-link 
+    {
+        display: block;
+        text-align: center;
+        padding: 10px 0;
+    }
+}
+
+
+.separator {
+    color: white;       /* cor do separador */
+    margin: 0 10px;     /* espaço à esquerda e direita */
+    font-weight: bold;
+     font-size: 24px;
+}
+
+.navbar {
+    height: 80px;  /* ajusta conforme quiseres */
+}
+
+/* Mudar cor de fundo */
+.navbar.bg-primary {
+    background-color: #004080 !important;
+}
+
+/* Mudar cor do texto */
+.navbar .nav-link {
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+/* Cor ao passar o mouse */
+.navbar .nav-link:hover {
+    color: yellow;
+}
+
+/* Mudar cor do brand */
+.navbar .navbar-brand {
+    color: orange;
+}
+
+/* Hover no brand */
+.navbar .navbar-brand:hover {
+    color: white;
+}
+/* Ajuste para o menu colapsável da primeira navbar */
+.navbar.navbar-expand-lg {
+    position: relative; /* garante que o z-index funcione */
+    z-index: 1050; /* maior que o da segunda navbar */
+}
+.navbar-collapse {
+    background-color: #004080;
+    z-index: 1051; /* garante que o menu fique acima da segunda navbar */
+}
+
+
